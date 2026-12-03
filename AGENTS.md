@@ -1,7 +1,7 @@
 # AZMARA mobile strategy game project
 
 <!-- CORE-RULES v2 (short) — full rules: BLACK UMBRELLA GROUP/SYSTEM/DOCUMENTS/MASTER_GOVERNANCE/AGENT_CORE_RULES_CURRENT_VERSION_V4.md -->
-**Core rules:** Only Shakeel approves. Only Codex runs git, within core rule 2 (AD-AIOS-114); Claude chats never do. Never touch `PRIVATE — API KEYS — DO NOT SYNC`. Never delete. Move unwanted files only to `~/_to_delete/<WHAT>_<date>/` on the Mac (core rule 4). Fable = Lead Architect and admin; the AZMARA chat (Claude) is lead designer; Codex builds only from LOCKed files (core rule 11, AD-AIOS-115). AGENTS.md = standing rules only (under 16 KB). Every finished task ends in a commit by Codex (core rule 10). **BUILD FREEZE (24 Oct 2026) still on for AZMARA: no feature building until Shakeel lifts it in writing; review, docs and one-by-one approved fixes only (OA-AIOS-406). Lifted for ZYRA only, 29 Oct.** These win on any conflict.
+**Core rules:** Only Shakeel approves. Only Codex runs git, within core rule 2 (AD-AIOS-114); Claude chats never do. Never touch `PRIVATE — API KEYS — DO NOT SYNC`. Never delete. Move unwanted files only to `~/_to_delete/<WHAT>_<date>/` on the Mac (core rule 4). Fable = Lead Architect and admin; the main chat (Claude) is lead designer; Codex builds only from LOCKed files (core rule 11, AD-AIOS-115). AGENTS.md = standing rules only (under 16 KB). Every finished task ends in a commit by Codex (core rule 10). **BUILD FREEZE (24 Oct 2026) still on for AZMARA: no feature building until Shakeel lifts it in writing; review, docs and one-by-one approved fixes only (OA-AIOS-406). Lifted for ZYRA only, 29 Oct.** These win on any conflict.
 <!-- /CORE-RULES -->
 
 ## Backend readiness (AD-AIOS-142)
@@ -67,7 +67,7 @@ The previous long version, with its round notes, is `docs/archive/AGENTS_2026-10
   check. This does not override DEC-084: obtain fresh explicit Owner permission
   before any automated/headless browser run, and never auto-open visible Chrome.
 
-- Same system as ZYRA (charters V6 rule 11, Founder 31 Oct 2026): after each LOCK the AZMARA chat writes a build brief
+- Same system as ZYRA (charters V6 rule 11, Founder 31 Oct 2026): after each LOCK the main chat writes a build brief
   in `docs/approved/<FEATURE>/BUILD_BRIEF_<YYYY-MM-DD>.md` and one WAITING line in `docs/approved/BUILD_QUEUE.md`;
   Codex builds the queue at 01:00 or at once on any message from Shakeel in the AZMARA Codex chat (rule 9) and never
   asks Shakeel - a question goes in `docs/approved/QUESTIONS.md` and the line waits as QUESTION (rule 10). The AZMARA
@@ -181,7 +181,7 @@ Founder, 12 Nov 2026: "all codex chats ... if they find issues that block anythi
 to claude so they can continue working ... rather than showing at end of the run. i want every codex chat to learn this."
 1. The moment you find something that blocks, or will block, any line (a gap or clash in a brief or LOCK, a missing server
    contract, an unclear design detail), **stop only that part** and at once show Shakeel, in the chat, a ready-to-paste
-   message headed **"Paste this to <name> Claude chat"**: **AZMARA Claude chat** for design, LOCK, spec, app-brief and
+   message headed **"Paste this to <name> Claude chat"**: **main chat** for design, LOCK, spec, app-brief and
    wording questions; **Fable - BLACK UMBRELLA GROUP Claude chat** for server-design questions (scoring, storage, data
    protection, server briefs) - Founder 12 Nov "Fable answers server (Recommended)". Plain words, exact questions, the file and line it is about.
 2. Also file the `QUESTIONS.md` row as usual, then **keep working** on every line and step that is not blocked. Never wait
