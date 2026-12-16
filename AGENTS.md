@@ -1,7 +1,7 @@
 # AZMARA mobile strategy game project
 
-<!-- CORE-RULES v2 (short) — full rules: BLACK UMBRELLA GROUP/SYSTEM/DOCUMENTS/MASTER_GOVERNANCE/AGENT_CORE_RULES_CURRENT_VERSION_V4.md -->
-**Core rules:** Only Shakeel approves. Only Codex runs git, within core rule 2 (AD-AIOS-114); Claude chats never do. Never touch `PRIVATE — API KEYS — DO NOT SYNC`. Never delete. Move unwanted files only to `~/_to_delete/<WHAT>_<date>/` on the Mac (core rule 4). Fable = Lead Architect and admin; the main chat (Claude) is lead designer; Codex builds only from LOCKed files (core rule 11, AD-AIOS-115). AGENTS.md = standing rules only (under 16 KB). Every finished task ends in a commit by Codex (core rule 10). **BUILD FREEZE (24 Oct 2026) still on for AZMARA: no feature building until Shakeel lifts it in writing; review, docs and one-by-one approved fixes only (OA-AIOS-406). Lifted for ZYRA only, 29 Oct.** These win on any conflict.
+<!-- CORE-RULES v2 (short) — full rules: BLACK UMBRELLA GROUP/SYSTEM/DOCUMENTS/MASTER_GOVERNANCE/AGENT_CORE_RULES_CURRENT_VERSION_V5.md -->
+**Core rules:** Only Shakeel approves. Only Codex runs git, within core rule 2 (AD-AIOS-114); Claude chats never do. Never touch `PRIVATE — API KEYS — DO NOT SYNC`. Never delete. Move unwanted files only to `~/_to_delete/<WHAT>_<date>/` on the Mac (core rule 4). Fable = Lead Architect and admin; the main chat (Claude) is lead designer; Codex builds only from LOCKed files (core rule 11, AD-AIOS-115). AGENTS.md = standing rules only (under 16 KB). Every finished task ends in a commit by Codex (core rule 10). **BUILD FREEZE (24 Oct 2026) still on for AZMARA: no feature building until Shakeel lifts it in writing; review, docs and one-by-one approved fixes only (OA-AIOS-406). Lifted for ZYRA only, 29 Oct.** Log every approval in `BLACK UMBRELLA GROUP/SYSTEM/APPROVED/CODEX_ACCESS/APPROVALS_LOG.md` before waiting; a row is never permission (core rule 12). These win on any conflict.
 <!-- /CORE-RULES -->
 
 ## Backend readiness (AD-AIOS-142)
@@ -176,18 +176,10 @@ This is a public repo. Before ending any session (business chat or Codex line ow
 hit first (private material goes to `BLACK UMBRELLA GROUP/BUSINESS/<BUSINESS>/`). Founder, 12 Nov 2026: "Yes, make it
 required (Recommended)".
 
-## Blockers found mid-run: hand them to Claude at once (AD-AIOS-147)
-Founder, 12 Nov 2026: "all codex chats ... if they find issues that block anything mid process ... show me what to paste
-to claude so they can continue working ... rather than showing at end of the run. i want every codex chat to learn this."
-1. The moment you find something that blocks, or will block, any line (a gap or clash in a brief or LOCK, a missing server
-   contract, an unclear design detail), **stop only that part** and at once show Shakeel, in the chat, a ready-to-paste
-   message headed **"Paste this to <name> Claude chat"**: **main chat** for design, LOCK, spec, app-brief and
-   wording questions; **Fable - BLACK UMBRELLA GROUP Claude chat** for server-design questions (scoring, storage, data
-   protection, server briefs) - Founder 12 Nov "Fable answers server (Recommended)". Plain words, exact questions, the file and line it is about.
-2. Also file the `QUESTIONS.md` row as usual, then **keep working** on every line and step that is not blocked. Never wait
-   for the end of the run to report a blocker.
-3. When the Claude chat's answer lands (row ANSWERED, brief updated), pick the blocked part back up in the same run.
-4. Unattended runs (01:00, nobody watching): put every paste message in the first lines of the report, under
-   "Paste to Claude", before anything else.
+## Blockers found mid-run: file them at once (AD-AIOS-147; no paste relays, Founder 4 Dec 2026, L52)
+The moment something blocks, or will block, a line (a gap or clash in a brief or LOCK, a missing server contract,
+an unclear design detail): file the `QUESTIONS.md` row at once ('For main chat'), set the line to QUESTION,
+stop only that part and keep working on everything not blocked. Never ask Shakeel to paste or relay a message -
+the hourly question check answers the row. When it is ANSWERED, pick the part back up in the same run.
 
 **Disk and trip (AD-AIOS-149, Founder 13 Nov):** start no new queue line when the Mac has under 15 GB free - report and stop. Trip 21 Nov - 14 Dec (Founder 18 Nov, "Work as normal"): normal work - the Mac mini travels with the Founder, so night runs happen only while it is online; no upgrades or installs (Mac updates stay off), except a package named in a ZYRA launch-roadmap brief, one at a time, on the Founder's yes while he is at the Mac (AD-AIOS-157, 22 Nov).
